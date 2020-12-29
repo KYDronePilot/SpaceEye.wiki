@@ -1,37 +1,41 @@
 # Installing on Windows
 
 The latest SpaceEye releases for Windows are **not signed**, and will require
-extra installation steps to get around browser and Microsoft SmartScreen
-warnings. I can assure you that the Windows version of this app is effectively
-the same in functionality as the Mac version, which has been manually verified
+extra installation steps to dismiss browser and Microsoft SmartScreen warnings.
+
+I can assure you that the Windows version of this app is effectively the same in
+functionality as the Mac version, which has been manually verified and approved
 by Apple.
 
-This process will be less painful in the future, once I can obtain a cert and
-get the app listed in the Microsoft Store.
+These extra steps will be avoidable in the future once the app is listed in the
+Microsoft Store.
 
 **Note**: if you use a browser that is not listed and you get a warning when
 downloading, please [create an
-issue](https://github.com/KYDronePilot/SpaceEye/issues/new). In the meantime,
-look at tutorials for other browsers; the process will likely be similar for
-yours.
+issue](https://github.com/KYDronePilot/SpaceEye/issues/new) and I will add
+instructions for that browser. In the meantime, look at tutorials for other
+browsers; the process will likely be similar for yours.
 
 ## Step 1: Download the installer
 
-[Click
-here](https://github.com/KYDronePilot/SpaceEye/releases/download/v1.0.4/SpaceEye-Setup-1.0.4.exe)
-to begin installing the latest version of the app
+### Download: [SpaceEye-Setup-1.0.4.exe](https://github.com/KYDronePilot/SpaceEye/releases/download/v1.0.4/SpaceEye-Setup-1.0.4.exe)
+
+Click the link above to begin downloading the latest version of the app
+installer.
 
 ## Step 2: Dismiss browser warnings
 
 If the browser you are using is listed below, click its link for
-browser-specific instructions to dismiss warnings that prevent running the
-installer. Otherwise, your browser shouldn't give any warnings and you can
-[click here](#step-3-dismiss-microsoft-smartscreen-warnings) to skip to the next
-step.
+browser-specific instructions to dismiss warnings that prevent you from running
+the installer.
 
 - [Google Chrome](#google-chrome)
 - [Microsoft Edge](#microsoft-edge)
 - [Internet Explorer](#internet-explorer)
+
+If your browser isn't listed, you likely won't run into browser warnings. Once
+the file is done downloading, click to open it and continue with [step
+3](#step-3-dismiss-microsoft-smartscreen-warnings).
 
 ### Google Chrome
 
@@ -55,8 +59,8 @@ Now, open the installer by clicking on the download:
 
 <img src="img/chrome/4_open_download.jpg" alt="Chrome open download">
 
-Proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings) to handle
-Microsoft SmartScreen warnings.
+You can now proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings)
+to dismiss Microsoft SmartScreen warnings.
 
 ### Microsoft Edge
 
@@ -91,8 +95,8 @@ it.
 
 <img src="img/edge/6_open_the_download.jpg" alt="Edge - open download">
 
-Proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings) to handle
-Microsoft SmartScreen warnings.
+You can now proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings)
+to dismiss Microsoft SmartScreen warnings.
 
 ### Internet Explorer
 
@@ -123,7 +127,7 @@ Finally choose "Run anyway" to start the installer.
 <img src="img/ie/5_run_anyway.jpg" alt="IE second warning - run anyway" width="60%">
 
 You can now proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings)
-below to handle Microsoft SmartScreen warnings.
+below to dismiss Microsoft SmartScreen warnings.
 
 ## Step 3: Dismiss Microsoft SmartScreen warnings
 
