@@ -25,8 +25,8 @@ to begin installing the latest version of the app
 
 If the browser you are using is listed below, click it for browser-specific
 instructions to dismiss warnings that prevent running the installer. Otherwise,
-your browser shouldn't give any warnings and you can [click here]() to skip to
-the next step.
+your browser shouldn't give any warnings and you can [click
+here](#step-3-dismiss-microsoft-smartscreen-warnings) to skip to the next step.
 
 - [Google Chrome](#google-chrome)
 - [Microsoft Edge](#microsoft-edge)
@@ -40,7 +40,7 @@ dangerous:
 ![Chrome download warning](img/chrome/1_download_warning.jpg)
 
 If you do not see this warning, click to open the download and proceed to [step
-3]()
+3](#step-3-dismiss-microsoft-smartscreen-warnings)
 
 Otherwise, click the arrow (^) shown below to open more options:
 
@@ -55,7 +55,8 @@ Now, open the installer by clicking on the download:
 
 ![Chrome open download](img/chrome/4_open_download.jpg)
 
-Proceed to [step 3]() to handle Microsoft SmartScreen warnings.
+Proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings) to handle
+Microsoft SmartScreen warnings.
 
 ### Microsoft Edge
 
@@ -65,7 +66,7 @@ dangerous:
 ![Edge download warning](img/edge/1_download_warning.jpg)
 
 If you do not see this warning, click to open the download and proceed to [step
-3]()
+3](#step-3-dismiss-microsoft-smartscreen-warnings)
 
 Otherwise, click the 3 dots (...) shown below to open more options:
 
@@ -91,9 +92,8 @@ it.
 
 ![Edge - open download](img/edge/6_open_the_download.jpg)
 
-Proceed to [step 3]() to handle Microsoft SmartScreen warnings.
-
-### Firefox
+Proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings) to handle
+Microsoft SmartScreen warnings.
 
 ### Internet Explorer
 
@@ -107,7 +107,8 @@ dangerous:
 
 ![IE warning](img/ie/2_warning.jpg)
 
-If you do not see this warning, you can proceed to [step 3]()
+If you do not see this warning, you can proceed to [step
+3](#step-3-dismiss-microsoft-smartscreen-warnings)
 
 Otherwise, click the "Actions" button shown below to open more options:
 
@@ -122,8 +123,8 @@ Finally choose "Run anyway" to start the installer.
 
 ![IE second warning - run anyway](img/ie/5_run_anyway.jpg)
 
-You can now proceed to [step 3]() below to handle Microsoft SmartScreen
-warnings.
+You can now proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings)
+below to handle Microsoft SmartScreen warnings.
 
 ## Step 3: Dismiss Microsoft SmartScreen warnings
 
