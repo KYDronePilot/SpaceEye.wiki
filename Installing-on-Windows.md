@@ -63,28 +63,28 @@ Microsoft SmartScreen warnings.
 Once the download is complete, you may see a warning about the download being
 dangerous:
 
-<img src="img/edge/1_download_warning.jpg" alt="Edge download warning">
+<img src="img/edge/1_download_warning.jpg" alt="Edge download warning" width="75%">
 
 If you **do not** see this warning, click to open the download and proceed to
 [step 3](#step-3-dismiss-microsoft-smartscreen-warnings).
 
 Otherwise, click the 3 dots (...) shown below to open more options:
 
-<img src="img/edge/2_download_warning_choose_options.jpg" alt="Edge download warning - more options">
+<img src="img/edge/2_download_warning_choose_options.jpg" alt="Edge download warning - more options" width="75%">
 
 Next, select "Keep" from the options menu as a first step to allow the file to
 be opened:
 
-<img src="img/edge/3_initial_keep.jpg" alt="Edge download warning options - keep">
+<img src="img/edge/3_initial_keep.jpg" alt="Edge download warning options - keep" width="75%">
 
 A second warning should appear. This time, click the "Show more" button to open
 more options:
 
-<img src="img/edge/4_second_warning.jpg" alt="Edge download - second warning">
+<img src="img/edge/4_second_warning.jpg" alt="Edge download - second warning" width="65%">
 
 From the additional options, select "Keep anyway".
 
-<img src="img/edge/5_second_keep_anyway.jpg" alt="Edge download - second keep">
+<img src="img/edge/5_second_keep_anyway.jpg" alt="Edge download - second keep" width="65%">
 
 Finally, click on the name of the file ("SpaceEye-Setup-{version}.exe") to open
 it.
@@ -116,11 +116,11 @@ Otherwise, click the "Actions" button shown below to open more options:
 Next, another warning should appear. Click on "More Options" to show additional
 options again.
 
-<img src="img/ie/4_actions_choose_more_options.jpg" alt="IE second warning - click options">
+<img src="img/ie/4_actions_choose_more_options.jpg" alt="IE second warning - click options" width="60%">
 
 Finally choose "Run anyway" to start the installer.
 
-<img src="img/ie/5_run_anyway.jpg" alt="IE second warning - run anyway">
+<img src="img/ie/5_run_anyway.jpg" alt="IE second warning - run anyway" width="60%">
 
 You can now proceed to [step 3](#step-3-dismiss-microsoft-smartscreen-warnings)
 below to handle Microsoft SmartScreen warnings.
@@ -130,17 +130,17 @@ below to handle Microsoft SmartScreen warnings.
 At this point the installer should be trying to run, but may be stopped by
 Microsoft SmartScreen warnings as shown below:
 
-<img src="img/smartscreen/1_warning.jpg" alt="SmartScreen warning">
+<img src="img/smartscreen/1_warning.jpg" alt="SmartScreen warning" width="55%">
 
 If you do not see this warning, but a prompt asking if you want to run this
 program, choose to run it.
 
 Otherwise, click the "More info" button to make the run button visible:
 
-<img src="img/smartscreen/2_more_info.jpg" alt="SmartScreen warning - more info">
+<img src="img/smartscreen/2_more_info.jpg" alt="SmartScreen warning - more info" width="55%">
 
 Finally, click "Run anyway" to start the installer.
 
-<img src="img/smartscreen/3_run_anyway.jpg" alt="SmartScreen warning - run anyway">
+<img src="img/smartscreen/3_run_anyway.jpg" alt="SmartScreen warning - run anyway" width="55%">
 
 SpaceEye will now install itself automatically and open when complete.
