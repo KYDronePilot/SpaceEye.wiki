@@ -23,10 +23,11 @@ to begin installing the latest version of the app
 
 ## Step 2: Dismiss browser warnings
 
-If the browser you are using is listed below, click it for browser-specific
-instructions to dismiss warnings that prevent running the installer. Otherwise,
-your browser shouldn't give any warnings and you can [click
-here](#step-3-dismiss-microsoft-smartscreen-warnings) to skip to the next step.
+If the browser you are using is listed below, click its link for
+browser-specific instructions to dismiss warnings that prevent running the
+installer. Otherwise, your browser shouldn't give any warnings and you can
+[click here](#step-3-dismiss-microsoft-smartscreen-warnings) to skip to the next
+step.
 
 - [Google Chrome](#google-chrome)
 - [Microsoft Edge](#microsoft-edge)
@@ -39,8 +40,8 @@ dangerous:
 
 ![Chrome download warning](img/chrome/1_download_warning.jpg)
 
-If you do not see this warning, click to open the download and proceed to [step
-3](#step-3-dismiss-microsoft-smartscreen-warnings)
+If you **do not** see this warning, click to open the download and proceed to
+[step 3](#step-3-dismiss-microsoft-smartscreen-warnings).
 
 Otherwise, click the arrow (^) shown below to open more options:
 
@@ -65,8 +66,8 @@ dangerous:
 
 ![Edge download warning](img/edge/1_download_warning.jpg)
 
-If you do not see this warning, click to open the download and proceed to [step
-3](#step-3-dismiss-microsoft-smartscreen-warnings)
+If you **do not** see this warning, click to open the download and proceed to
+[step 3](#step-3-dismiss-microsoft-smartscreen-warnings).
 
 Otherwise, click the 3 dots (...) shown below to open more options:
 
@@ -107,8 +108,8 @@ dangerous:
 
 ![IE warning](img/ie/2_warning.jpg)
 
-If you do not see this warning, you can proceed to [step
-3](#step-3-dismiss-microsoft-smartscreen-warnings)
+If you **do not** see this warning, you can proceed to [step
+3](#step-3-dismiss-microsoft-smartscreen-warnings).
 
 Otherwise, click the "Actions" button shown below to open more options:
 
