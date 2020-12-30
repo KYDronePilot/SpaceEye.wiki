@@ -18,7 +18,7 @@ browsers; the process will likely be similar for yours.
 
 ## Step 1: Download the installer
 
-### Download: [SpaceEye-Setup-1.1.1.exe](https://github.com/KYDronePilot/SpaceEye/releases/download/v1.1.1/SpaceEye-Setup-1.1.1.exe)
+### Download: [SpaceEye-Setup-1.1.2.exe](https://github.com/KYDronePilot/SpaceEye/releases/download/v1.1.2/SpaceEye-Setup-1.1.2.exe)
 
 Click the link above to begin downloading the latest version of the app
 installer.
