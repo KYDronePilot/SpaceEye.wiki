@@ -1,14 +1,12 @@
 # Installing on Windows
 
 The latest SpaceEye releases for Windows are **not signed**, and will require
-extra installation steps to dismiss browser and Microsoft SmartScreen warnings.
+extra steps to dismiss Microsoft SmartScreen warnings and potential browser
+warnings when installing.
 
-I can assure you that the Windows version of this app is effectively the same in
-functionality as the Mac version, which has been manually verified and approved
-by Apple.
-
-These extra steps will be avoidable in the future once the app is listed in the
-Microsoft Store.
+These extra steps can be avoided by installing SpaceEye from the
+[Microsoft Store](https://www.microsoft.com/store/apps/9NF3WZ8TT6MN?cid=docslink&ocid=docslink2),
+where the app has been manually reviewed and approved by Microsoft.
 
 **Note**: if you use a browser that is not listed and you get a warning when
 downloading, please [create an
